@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Thando ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* PASSWORD SCREEN */
+#passwordScreen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.password-box {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  margin-top: 15px;
+  text-align: center;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: #ff5e94;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff5e94;
+  color: white;
+}
+
+/* MAIN CONTENT */
+#mainContent {
+  display: none;
+}
+
+section {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+h1, h2 {
+  font-family: 'Pacifico', cursive;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.glass {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 600px;
+  margin: 20px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.25);
+  padding: 20px;
+  margin: 10px;
+  border-radius: 15px;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* SLIDER */
+.slider {
+  position: relative;
+  max-width: 500px;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  padding: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  user-select: none;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+footer {
+  padding: 20px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Floating Hearts */
+.heart {
+  position: fixed;
+  top: -10px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen">
+  <div class="password-box">
+    <h2>For Thando 💕</h2>
+    <p>Clue: First nickname you gave me 😉</p>
+    <input type="password" id="passwordInput" placeholder="Enter password">
+    <br>
+    <button onclick="checkPassword()">Unlock ❤️</button>
+    <p id="error" style="color:#fff; margin-top:10px;"></p>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent">
+
+<section class="hero">
+  <h1>Happy Valentine's Day Thando ❤️</h1>
+  <p>From your favourite human, Kamo 😌</p>
+</section>
+
+<section>
+  <div class="glass">
+    <h2>My Sweet Princess, The Love of my Life 💕</h2>
+    <p>
+      If love had a face, it would look like your smile.  
+      If peace had a sound, it would be your laugh.  
+      And if happiness had a home, it would be wherever you are.  
+      Thando, you make my world softer, brighter, sweeter and i appreciate that so much.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Reasons I Adore You 💖</h2>
+  <div class="cards">
+    <div class="card">The way you say my name 🥹</div>
+    <div class="card">Your playful energy 😌</div>
+    <div class="card">Your caring heart 💕</div>
+    <div class="card">Your beautiful mind ✨</div>
+  </div>
+</section>
+
+<section>
+  <h2>Our Memories 📸</h2>
+  <div class="slider">
+    <div class="slide"><img src="us1.jpeg" alt="Memory 1"></div>
+    <div class="slide"><img src="us2.jpeg" alt="Memory 2"></div>
+    <div class="slide"><img src="us3.jpeg" alt="Memory 3"></div>
+
+    <a class="prev" onclick="changeSlide(-1)">❮</a>
+    <a class="next" onclick="changeSlide(1)">❯</a>
+  </div>
+</section>
+
+<section>
+  <h2>One Last Thing...</h2>
+  <div class="glass">
+    <p>
+      I choose you when you're laughing.  
+      I choose you when you're quiet.  
+      I choose you in every version of you.  
+      Today. Tomorrow. Always. ❤️
+    </p>
+  </div>
+</section>
+
+<footer>
+  Made with too much love by Kamo 💌 | Valentine's Day 2026
+</footer>
+
+</div>
+
+<script>
+function checkPassword() {
+  const password = document.getElementById("passwordInput").value;
+  if (password === "Paroro") {
+    document.getElementById("passwordScreen").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+  } else {
+    document.getElementById("error").innerText = "Hmm... that's not it 😉";
+  }
+}
+
+let slideIndex = 0;
+showSlide(slideIndex);
+
+function changeSlide(n) {
+  showSlide(slideIndex += n);
+}
+
+function showSlide(n) {
+  let slides = document.getElementsByClassName("slide");
+  if (n >= slides.length) slideIndex = 0;
+  if (n < 0) slideIndex = slides.length - 1;
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  slides[slideIndex].style.display = "block";
+}
+
+/* Floating hearts */
+function createHearts() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 5000);
+}
+setInterval(createHearts, 400);
+</script>
+
+</body>
+</html>
